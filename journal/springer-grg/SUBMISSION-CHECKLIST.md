@@ -1,21 +1,22 @@
 # Step-by-Step Submission Instructions (Springer *GRG* -> arXiv Unlock)
 
-Everything is built, verified, and ready in `journal/springer-grg/`. Nothing has been sent or submitted externally without your action. Follow these exact steps when you are ready:
+Everything is built, SymPy-audited, verified, and ready in `journal/springer-grg/`. Nothing has been sent or submitted externally without your action. Follow these exact steps when you are ready:
 
 ---
 
-### Step 1 — Author Metadata Already Stamped & Verified
+### Step 1 — Author & Archive Metadata Already Stamped & Verified
 - **Name:** Douglas Ek
 - **Affiliation:** Independent Researcher, Båstad, Sweden
 - **Email:** `douglas@swedishsoftwareengineers.com`
 - **ORCID:** `https://orcid.org/0009-0003-2422-6098` (`0009-0003-2422-6098`)
-- *(Tip: On your ORCID page `https://orcid.org/my-orcid`, click **Works -> Add -> Add DOI** and paste `10.5281/zenodo.23890258` with visibility set to **Everyone** so editors clicking your ORCID link see your archived monograph immediately.)*
+- **Zenodo Archive (`v0.27.4`):** `https://doi.org/10.5281/zenodo.23931373`
+- *(Tip: On your ORCID page `https://orcid.org/my-orcid`, click **Works -> Add -> Add DOI** and paste `10.5281/zenodo.23931373` with visibility set to **Everyone** so editors clicking your ORCID link see your archived software and monograph immediately.)*
 
 ---
 
 ### Step 2 — Send the Short Courtesy Update to Prof. Paul Tod (Optional, Recommended)
 - Open `journal/springer-grg/NOTE-TO-PAUL-TOD.md`, attach `journal/springer-grg/sn-article.pdf`, and send to `paul.tod@sjc.ox.ac.uk`.
-- Why do this right before or right as you submit to *GRG*? You promised him an update, *GRG* is one of his home journals, and keeping goodwill with an Oxford relativist who already endorsed you is priceless.
+- Per Springer policy, Prof. Tod is **not** named in the manuscript's `Acknowledgements` without written consent (and is transparently disclosed in `COVER-LETTER-GRG.md` for editorial records).
 
 ---
 

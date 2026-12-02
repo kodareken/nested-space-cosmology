@@ -1,6 +1,6 @@
 %% BioMed_Central_Bib_Style_v1.01
 
-\begin{thebibliography}{42}
+\begin{thebibliography}{41}
 % BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24
 \ifx \bisbn   \undefined \def \bisbn  #1{ISBN #1}\fi
 \ifx \binits  \undefined \def \binits#1{#1}\fi
@@ -115,6 +115,19 @@
 \endbibitem
 
 %%% 6
+\bibitem[\protect\citeauthoryear{Penrose}{1996}]{Penrose1996}
+\begin{barticle}
+\bauthor{\bsnm{Penrose}, \binits{R.}}:
+\batitle{On gravity's role in quantum state reduction}.
+\bjtitle{Gen. Relativ. Gravit.}
+\bvolume{28},
+\bfpage{581}--\blpage{600}
+(\byear{1996})
+\doiurl{10.1007/BF02105068}
+\end{barticle}
+\endbibitem
+
+%%% 7
 \bibitem[\protect\citeauthoryear{Penrose}{2010}]{Penrose2010}
 \begin{bbook}
 \bauthor{\bsnm{Penrose}, \binits{R.}}:
@@ -125,7 +138,7 @@
 \end{bbook}
 \endbibitem
 
-%%% 7
+%%% 8
 \bibitem[\protect\citeauthoryear{Tod}{2015}]{Tod2015}
 \begin{barticle}
 \bauthor{\bsnm{Tod}, \binits{K.P.}}:
@@ -138,7 +151,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 8
+%%% 9
 \bibitem[\protect\citeauthoryear{Gurzadyan and
   Penrose}{2013}]{GurzadyanPenrose2013}
 \begin{barticle}
@@ -153,7 +166,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 9
+%%% 10
 \bibitem[\protect\citeauthoryear{Einstein and Rosen}{1935}]{EinsteinRosen1935}
 \begin{barticle}
 \bauthor{\bsnm{Einstein}, \binits{A.}},
@@ -167,7 +180,22 @@
 \end{barticle}
 \endbibitem
 
-%%% 10
+%%% 11
+\bibitem[\protect\citeauthoryear{Morris and Thorne}{1988}]{MorrisThorne1988}
+\begin{barticle}
+\bauthor{\bsnm{Morris}, \binits{M.S.}},
+\bauthor{\bsnm{Thorne}, \binits{K.S.}}:
+\batitle{Wormholes in spacetime and their use for interstellar travel: {A} tool
+  for teaching general relativity}.
+\bjtitle{Am. J. Phys.}
+\bvolume{56},
+\bfpage{395}--\blpage{412}
+(\byear{1988})
+\doiurl{10.1119/1.15620}
+\end{barticle}
+\endbibitem
+
+%%% 12
 \bibitem[\protect\citeauthoryear{Frolov
   et~al.}{1990}]{FrolovMarkovMukhanov1990}
 \begin{barticle}
@@ -183,7 +211,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 11
+%%% 13
 \bibitem[\protect\citeauthoryear{Smolin}{1992}]{Smolin1992}
 \begin{barticle}
 \bauthor{\bsnm{Smolin}, \binits{L.}}:
@@ -196,7 +224,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 12
+%%% 14
 \bibitem[\protect\citeauthoryear{Bronnikov et~al.}{2007}]{Bronnikov2007}
 \begin{barticle}
 \bauthor{\bsnm{Bronnikov}, \binits{K.A.}},
@@ -211,7 +239,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 13
+%%% 15
 \bibitem[\protect\citeauthoryear{Bronnikov and
   Donskoy}{2010}]{BronnikovDonskoy2010}
 \begin{barticle}
@@ -226,7 +254,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 14
+%%% 16
 \bibitem[\protect\citeauthoryear{Pop{\l}awski}{2010}]{Poplawski2010}
 \begin{barticle}
 \bauthor{\bsnm{Pop{\l}awski}, \binits{N.J.}}:
@@ -239,7 +267,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 15
+%%% 17
 \bibitem[\protect\citeauthoryear{Pop{\l}awski}{2012}]{Poplawski2012}
 \begin{barticle}
 \bauthor{\bsnm{Pop{\l}awski}, \binits{N.J.}}:
@@ -252,22 +280,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 16
-\bibitem[\protect\citeauthoryear{Morris and Thorne}{1988}]{MorrisThorne1988}
-\begin{barticle}
-\bauthor{\bsnm{Morris}, \binits{M.S.}},
-\bauthor{\bsnm{Thorne}, \binits{K.S.}}:
-\batitle{Wormholes in spacetime and their use for interstellar travel: {A} tool
-  for teaching general relativity}.
-\bjtitle{Am. J. Phys.}
-\bvolume{56},
-\bfpage{395}--\blpage{412}
-(\byear{1988})
-\doiurl{10.1119/1.15620}
-\end{barticle}
-\endbibitem
-
-%%% 17
+%%% 18
 \bibitem[\protect\citeauthoryear{Simpson and Visser}{2019}]{SimpsonVisser2019}
 \begin{barticle}
 \bauthor{\bsnm{Simpson}, \binits{A.}},
@@ -281,7 +294,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 18
+%%% 19
 \bibitem[\protect\citeauthoryear{Carballo-Rubio
   et~al.}{2020}]{CarballoRubio2020}
 \begin{barticle}
@@ -298,7 +311,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 19
+%%% 20
 \bibitem[\protect\citeauthoryear{Kossowski and
   Kriele}{1993}]{KossowskiKriele1993}
 \begin{barticle}
@@ -313,7 +326,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 20
+%%% 21
 \bibitem[\protect\citeauthoryear{Israel}{1966}]{Israel1966}
 \begin{barticle}
 \bauthor{\bsnm{Israel}, \binits{W.}}:
@@ -326,7 +339,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 21
+%%% 22
 \bibitem[\protect\citeauthoryear{Gibbons and
   Hawking}{1977}]{GibbonsHawking1977}
 \begin{barticle}
@@ -341,7 +354,35 @@
 \end{barticle}
 \endbibitem
 
-%%% 22
+%%% 23
+\bibitem[\protect\citeauthoryear{Coleman and
+  De~Luccia}{1980}]{ColemanDeLuccia1980}
+\begin{barticle}
+\bauthor{\bsnm{Coleman}, \binits{S.}},
+\bauthor{\bsnm{De~Luccia}, \binits{F.}}:
+\batitle{Gravitational effects on and of vacuum decay}.
+\bjtitle{Phys. Rev. D}
+\bvolume{21},
+\bfpage{3305}--\blpage{3315}
+(\byear{1980})
+\doiurl{10.1103/PhysRevD.21.3305}
+\end{barticle}
+\endbibitem
+
+%%% 24
+\bibitem[\protect\citeauthoryear{Parke}{1983}]{Parke1983}
+\begin{barticle}
+\bauthor{\bsnm{Parke}, \binits{S.}}:
+\batitle{Gravity and the decay of the false vacuum}.
+\bjtitle{Phys. Lett. B}
+\bvolume{121},
+\bfpage{313}--\blpage{315}
+(\byear{1983})
+\doiurl{10.1016/0370-2693(83)91376-X}
+\end{barticle}
+\endbibitem
+
+%%% 25
 \bibitem[\protect\citeauthoryear{Jacobson}{1995}]{Jacobson1995}
 \begin{barticle}
 \bauthor{\bsnm{Jacobson}, \binits{T.}}:
@@ -354,7 +395,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 23
+%%% 26
 \bibitem[\protect\citeauthoryear{Prigogine et~al.}{1989}]{Prigogine1989}
 \begin{barticle}
 \bauthor{\bsnm{Prigogine}, \binits{I.}},
@@ -370,7 +411,7 @@
 \end{barticle}
 \endbibitem
 
-%%% 24
+%%% 27
 \bibitem[\protect\citeauthoryear{Lima}{1996}]{Lima1996}
 \begin{barticle}
 \bauthor{\bsnm{Lima}, \binits{J.A.S.}}:
@@ -380,50 +421,6 @@
 \bfpage{2571}--\blpage{2577}
 (\byear{1996})
 \doiurl{10.1103/PhysRevD.54.2571}
-\end{barticle}
-\endbibitem
-
-%%% 25
-\bibitem[\protect\citeauthoryear{{Planck Collaboration}
-  et~al.}{2020}]{Planck2018}
-\begin{barticle}
-\bauthor{\bsnm{{Planck Collaboration}}},
-\bauthor{\bsnm{Aghanim}, \binits{N.}}, \betal:
-\batitle{Planck 2018 results. {VI}. {C}osmological parameters}.
-\bjtitle{Astron. Astrophys.}
-\bvolume{641},
-\bfpage{6}
-(\byear{2020})
-\doiurl{10.1051/0004-6361/201833910}
-\end{barticle}
-\endbibitem
-
-%%% 26
-\bibitem[\protect\citeauthoryear{Madhavacheril et~al.}{2024}]{ACTDR6_2024}
-\begin{barticle}
-\bauthor{\bsnm{Madhavacheril}, \binits{M.S.}}, \betal:
-\batitle{The {A}tacama {C}osmology {T}elescope: {DR6} gravitational lensing map
-  and cosmological parameters}.
-\bjtitle{Astrophys. J.}
-\bvolume{962},
-\bfpage{113}
-(\byear{2024})
-\doiurl{10.3847/1538-4357/acff5f}
-\end{barticle}
-\endbibitem
-
-%%% 27
-\bibitem[\protect\citeauthoryear{{DESI Collaboration} et~al.}{2025}]{DESI2024}
-\begin{barticle}
-\bauthor{\bsnm{{DESI Collaboration}}},
-\bauthor{\bsnm{Adame}, \binits{A.G.}}, \betal:
-\batitle{{DESI} 2024 {VI}: {C}osmological constraints from the measurements of
-  baryon acoustic oscillations}.
-\bjtitle{J. Cosmol. Astropart. Phys.}
-\bvolume{2025}(\bissue{02}),
-\bfpage{021}
-(\byear{2025})
-\doiurl{10.1088/1475-7516/2025/02/021}
 \end{barticle}
 \endbibitem
 
@@ -441,34 +438,21 @@
 \endbibitem
 
 %%% 29
-\bibitem[\protect\citeauthoryear{Asgari et~al.}{2021}]{KiDS1000_2021}
+\bibitem[\protect\citeauthoryear{{Planck Collaboration}
+  et~al.}{2020}]{Planck2018}
 \begin{barticle}
-\bauthor{\bsnm{Asgari}, \binits{M.}}, \betal:
-\batitle{{KiDS}-1000 cosmology: {C}osmic shear constraints and comparison
-  between two point statistics}.
+\bauthor{\bsnm{{Planck Collaboration}}},
+\bauthor{\bsnm{Aghanim}, \binits{N.}}, \betal:
+\batitle{Planck 2018 results. {VI}. {C}osmological parameters}.
 \bjtitle{Astron. Astrophys.}
-\bvolume{645},
-\bfpage{104}
-(\byear{2021})
-\doiurl{10.1051/0004-6361/202039070}
+\bvolume{641},
+\bfpage{6}
+(\byear{2020})
+\doiurl{10.1051/0004-6361/201833910}
 \end{barticle}
 \endbibitem
 
 %%% 30
-\bibitem[\protect\citeauthoryear{Abbott et~al.}{2023}]{DESY3_KiDS_2023}
-\begin{barticle}
-\bauthor{\bsnm{Abbott}, \binits{T.M.C.}}, \betal:
-\batitle{{DES} {Y3} + {KiDS}-1000: {C}onsistent cosmology combining cosmic
-  shear surveys}.
-\bjtitle{Open J. Astrophys.}
-\bvolume{6},
-\bfpage{36}
-(\byear{2023})
-\doiurl{10.21105/astro.2305.17173}
-\end{barticle}
-\endbibitem
-
-%%% 31
 \bibitem[\protect\citeauthoryear{Weyl}{1916}]{Weyl1916}
 \begin{barticle}
 \bauthor{\bsnm{Weyl}, \binits{H.}}:
@@ -481,19 +465,19 @@
 \end{barticle}
 \endbibitem
 
-%%% 32
+%%% 31
 \bibitem[\protect\citeauthoryear{Ek}{2026}]{Ek2026Zenodo}
 \begin{botherref}
 \oauthor{\bsnm{Ek}, \binits{D.}}:
 Nested-Space Cosmology: {T}he Geometry of a Universe ({F}oundation {E}dition
-  v0.27.0, Software and Numerical Archive).
+  v0.27.4, Software and Numerical Archive).
 Zenodo
 (2026).
-\doiurl{10.5281/zenodo.23890258}
+\doiurl{10.5281/zenodo.23931373}
 \end{botherref}
 \endbibitem
 
-%%% 33
+%%% 32
 \bibitem[\protect\citeauthoryear{Lindblom et~al.}{2006}]{Lindblom2006}
 \begin{barticle}
 \bauthor{\bsnm{Lindblom}, \binits{L.}},
@@ -510,7 +494,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 34
+%%% 33
 \bibitem[\protect\citeauthoryear{Hebey and Vaugon}{1993}]{HebeyVaugon1993}
 \begin{barticle}
 \bauthor{\bsnm{Hebey}, \binits{E.}},
@@ -523,7 +507,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 35
+%%% 34
 \bibitem[\protect\citeauthoryear{Goldberg}{1935}]{Goldberg1935}
 \begin{barticle}
 \bauthor{\bsnm{Goldberg}, \binits{M.}}:
@@ -535,7 +519,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 36
+%%% 35
 \bibitem[\protect\citeauthoryear{Chandrasekhar}{1931}]{Chandrasekhar1931}
 \begin{barticle}
 \bauthor{\bsnm{Chandrasekhar}, \binits{S.}}:
@@ -548,7 +532,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 37
+%%% 36
 \bibitem[\protect\citeauthoryear{Oppenheimer and
   Volkoff}{1939}]{OppenheimerVolkoff1939}
 \begin{barticle}
@@ -563,7 +547,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 38
+%%% 37
 \bibitem[\protect\citeauthoryear{Abbott et~al.}{2018}]{GW170817_2018}
 \begin{barticle}
 \bauthor{\bsnm{Abbott}, \binits{B.P.}}, \betal:
@@ -577,7 +561,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 39
+%%% 38
 \bibitem[\protect\citeauthoryear{Miller et~al.}{2021}]{MillerNICER2021}
 \begin{barticle}
 \bauthor{\bsnm{Miller}, \binits{M.C.}}, \betal:
@@ -587,6 +571,20 @@ Zenodo
 \bfpage{28}
 (\byear{2021})
 \doiurl{10.3847/2041-8213/ac089b}
+\end{barticle}
+\endbibitem
+
+%%% 39
+\bibitem[\protect\citeauthoryear{Rayleigh}{1917}]{Rayleigh1917}
+\begin{barticle}
+\bauthor{\bsnm{Rayleigh}, \binits{L.}}:
+\batitle{On the pressure developed in a liquid during the collapse of a
+  spherical cavity}.
+\bjtitle{Phil. Mag.}
+\bvolume{34},
+\bfpage{94}--\blpage{98}
+(\byear{1917})
+\doiurl{10.1080/14786440808635681}
 \end{barticle}
 \endbibitem
 
@@ -612,20 +610,6 @@ Zenodo
 \bfpage{71}--\blpage{97}
 (\byear{1879})
 \doiurl{10.1098/rspl.1879.0015}
-\end{barticle}
-\endbibitem
-
-%%% 42
-\bibitem[\protect\citeauthoryear{Nicastro et~al.}{2018}]{Nicastro2018}
-\begin{barticle}
-\bauthor{\bsnm{Nicastro}, \binits{F.}}, \betal:
-\batitle{Observations of the missing baryons in the warm-hot intergalactic
-  medium}.
-\bjtitle{Nature}
-\bvolume{558},
-\bfpage{406}--\blpage{409}
-(\byear{2018})
-\doiurl{10.1038/s41586-018-0204-1}
 \end{barticle}
 \endbibitem
 
