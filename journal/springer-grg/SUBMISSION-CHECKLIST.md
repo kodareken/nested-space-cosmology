@@ -10,17 +10,11 @@ Everything is built, SymPy-audited, verified, and ready in `journal/springer-grg
 - **Email:** `douglas@swedishsoftwareengineers.com`
 - **ORCID:** `https://orcid.org/0009-0003-2422-6098` (`0009-0003-2422-6098`)
 - **Zenodo Archive (`v0.27.4`):** `https://doi.org/10.5281/zenodo.23931373`
-- *(Tip: On your ORCID page `https://orcid.org/my-orcid`, click **Works -> Add -> Add DOI** and paste `10.5281/zenodo.23931373` with visibility set to **Everyone** so editors clicking your ORCID link see your archived software and monograph immediately.)*
+- *(Before submitting: make sure your ORCID profile `https://orcid.org/0009-0003-2422-6098` is unlocked/public, and under **Works -> Add -> Add DOI** add `10.5281/zenodo.23931373` with visibility set to **Everyone** so editors clicking your ORCID link see your archived software and monograph immediately.)*
 
 ---
 
-### Step 2 — Send the Short Courtesy Update to Prof. Paul Tod (Optional, Recommended)
-- Open `journal/springer-grg/NOTE-TO-PAUL-TOD.md`, attach `journal/springer-grg/sn-article.pdf`, and send to `paul.tod@sjc.ox.ac.uk`.
-- Per Springer policy, Prof. Tod is **not** named in the manuscript's `Acknowledgements` without written consent (and is transparently disclosed in `COVER-LETTER-GRG.md` for editorial records).
-
----
-
-### Step 3 — Upload to Springer *General Relativity and Gravitation* (5 minutes, $0 Fee)
+### Step 2 — Upload to Springer *General Relativity and Gravitation* (5 minutes, $0 Fee)
 1. Go to the official *General Relativity and Gravitation* submission portal:  
    `https://link.springer.com/journal/10714` -> click **"Submit manuscript"** (Springer Nature Snapp).
 2. Choose **Article Type:** `Research` (Original Research Article).
@@ -33,7 +27,7 @@ Everything is built, SymPy-audited, verified, and ready in `journal/springer-grg
 
 ---
 
-### Step 4 — Unlocking arXiv (`MOD-115301`) After Journal Acceptance
+### Step 3 — Unlocking arXiv (`MOD-115301`) After Journal Acceptance
 - Once *GRG* (or backup #2: *Classical and Quantum Gravity* / *European Physical Journal C*, which uses the **exact same `sn-jnl` files**) accepts the paper and assigns your `10.1007/...` DOI:
   1. Submit `sn-article.tex` + figures to `gr-qc` on arXiv, entering the published **Journal Reference** and **DOI** in the arXiv metadata fields.
   2. That satisfies the `MOD-115301` condition cleanly and establishes your peer-reviewed track record on `gr-qc` for future papers (including Paper II!).

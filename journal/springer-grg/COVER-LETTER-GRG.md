@@ -30,15 +30,13 @@ This manuscript investigates what exact algebraic and thermodynamic constraints 
 
 To avoid any overstatement of scope, the manuscript focuses strictly on the exact differential-geometric, variational, and harmonic-cascade theorems, and states explicitly in Sections 1 and 6 that the background scale $P = V(s_\star)$ (the cosmological constant scale), the pre-cascade cell ratio $\alpha_0 = (PV_0/m_0)^{1/4}$, and dynamical post-pinch decoupling of dark-sector modes remain open problems before confronting cosmological survey fits. All symbolic proofs and numerical benchmarks are backed by an open-source Python verification suite (`95/95` automated tests, archived on Zenodo at `https://doi.org/10.5281/zenodo.23931373`).
 
-### Suggested Reviewers & Disclosures
+### Suggested Reviewers
 
 Suggested experts in regular bounce/wormhole geometries, conformal/singular boundaries, and open-system gravitational thermodynamics (with no collaborative or institutional conflict of interest):
 - **Prof. Matt Visser** (Victoria University of Wellington) — regular bounce throats and traversable wormhole flare-out conditions.
 - **Prof. Kirill A. Bronnikov** (RUDN University / VNIIMS) — black-universe interiors and nonsingular bounces in *GRG*.
 - **Prof. Raúl Carballo-Rubio** (CP3-Origins, University of Southern Denmark) — geodesically complete regular core geometries.
 - **Dr. Nikodem J. Popławski** (University of New Haven) — nonsingular bounce spacetimes across interior throats.
-
-*(Disclosure for Editorial Transparency: Prof. K. Paul Tod of the University of Oxford previously endorsed the author's broader monograph archive for arXiv submission; he is not listed in the Acknowledgements as we have not requested consent to name him, and we disclose that prior arXiv endorsement transparently for your editorial records.)*
 
 This manuscript is original, is not under consideration by any other journal, and complies with all Springer Nature ethical and AI-transparency policies. Thank you very much for your time and consideration.
 

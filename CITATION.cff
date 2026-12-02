@@ -33,4 +33,4 @@ preferred-citation:
   version: "0.27.4"
   doi: "10.5281/zenodo.23931373"
   url: "https://doi.org/10.5281/zenodo.23931373"
-  notes: "Foundation Edition archive (Version 0.27.4). Generative AI tools (OpenAI Codex, Anthropic Claude, Google Gemini, and xAI Grok) assisted with symbolic checks, software, drafting, and auditing under the author's direction; Douglas Ek retains full scientific and publication responsibility."
+  notes: "Foundation Edition archive (Version 0.27.4). Generative AI collaborator tools, including Google Gemini, were used under the author's direction to assist with symbolic checks, software, drafting, and auditing; Douglas Ek retains full scientific and publication responsibility."
