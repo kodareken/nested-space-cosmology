@@ -1,6 +1,6 @@
 %% BioMed_Central_Bib_Style_v1.01
 
-\begin{thebibliography}{41}
+\begin{thebibliography}{40}
 % BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24
 \ifx \bisbn   \undefined \def \bisbn  #1{ISBN #1}\fi
 \ifx \binits  \undefined \def \binits#1{#1}\fi
@@ -495,19 +495,6 @@ Zenodo
 \endbibitem
 
 %%% 33
-\bibitem[\protect\citeauthoryear{Hebey and Vaugon}{1993}]{HebeyVaugon1993}
-\begin{barticle}
-\bauthor{\bsnm{Hebey}, \binits{E.}},
-\bauthor{\bsnm{Vaugon}, \binits{M.}}:
-\batitle{Le probl{\`e}me de {Y}amabe {\'e}quivariant}.
-\bjtitle{Bull. Sci. Math.}
-\bvolume{117},
-\bfpage{241}--\blpage{286}
-(\byear{1993})
-\end{barticle}
-\endbibitem
-
-%%% 34
 \bibitem[\protect\citeauthoryear{Goldberg}{1935}]{Goldberg1935}
 \begin{barticle}
 \bauthor{\bsnm{Goldberg}, \binits{M.}}:
@@ -519,7 +506,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 35
+%%% 34
 \bibitem[\protect\citeauthoryear{Chandrasekhar}{1931}]{Chandrasekhar1931}
 \begin{barticle}
 \bauthor{\bsnm{Chandrasekhar}, \binits{S.}}:
@@ -532,7 +519,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 36
+%%% 35
 \bibitem[\protect\citeauthoryear{Oppenheimer and
   Volkoff}{1939}]{OppenheimerVolkoff1939}
 \begin{barticle}
@@ -547,7 +534,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 37
+%%% 36
 \bibitem[\protect\citeauthoryear{Abbott et~al.}{2018}]{GW170817_2018}
 \begin{barticle}
 \bauthor{\bsnm{Abbott}, \binits{B.P.}}, \betal:
@@ -561,7 +548,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 38
+%%% 37
 \bibitem[\protect\citeauthoryear{Miller et~al.}{2021}]{MillerNICER2021}
 \begin{barticle}
 \bauthor{\bsnm{Miller}, \binits{M.C.}}, \betal:
@@ -574,7 +561,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 39
+%%% 38
 \bibitem[\protect\citeauthoryear{Rayleigh}{1917}]{Rayleigh1917}
 \begin{barticle}
 \bauthor{\bsnm{Rayleigh}, \binits{L.}}:
@@ -588,7 +575,7 @@ Zenodo
 \end{barticle}
 \endbibitem
 
-%%% 40
+%%% 39
 \bibitem[\protect\citeauthoryear{Lamb}{1932}]{Lamb1932}
 \begin{bbook}
 \bauthor{\bsnm{Lamb}, \binits{H.}}:
@@ -600,7 +587,7 @@ Zenodo
 \end{bbook}
 \endbibitem
 
-%%% 41
+%%% 40
 \bibitem[\protect\citeauthoryear{Rayleigh}{1879}]{Rayleigh1879}
 \begin{barticle}
 \bauthor{\bsnm{Rayleigh}, \binits{L.}}:
